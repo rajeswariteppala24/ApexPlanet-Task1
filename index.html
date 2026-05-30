@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ApexPlanet Task 1</title>
+<style>
+body{
+text-align:center;
+font-family:Arial;
+background:linear-gradient(to right,#e3f2fd,#fce4ec);
+}
+img{
+width:220px;
+border-radius:10px;
+}
+button{
+padding:10px 20px;
+background:blue;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+#page2{
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div id="page1">
+<h1>Welcome to My Webpage</h1>
+<h2>About Me</h2>
+
+<p>Welcome to my interactive webpage!</p>
+
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600">
+
+<br><br>
+
+<a href="https://www.google.com" target="_blank">
+Visit Google
+</a>
+
+<h3>My Skills</h3>
+<p>C, Python, Java</p>
+
+<button onclick="showInfo()">Click Me</button>
+</div>
+
+<div id="page2">
+<h1>🚀 ApexPlanet Internship</h1>
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+width="220">
+
+<p>
+This project is created using HTML, CSS and JavaScript.
+</p>
+
+<h3>Technologies Used</h3>
+<p>HTML | CSS | JavaScript</p>
+
+<h3>Goal</h3>
+<p>Become a Full Stack Web Developer.</p>
+
+<button onclick="goBack()">Back</button>
+</div>
+
+<script>
+function showInfo(){
+document.getElementById("page1").style.display="none";
+document.getElementById("page2").style.display="block";
+}
+
+function goBack(){
+document.getElementById("page2").style.display="none";
+document.getElementById("page1").style.display="block";
+}
+</script>
+
+</body>
+</html>
